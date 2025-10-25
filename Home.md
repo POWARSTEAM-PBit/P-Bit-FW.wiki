@@ -11,6 +11,8 @@ Firstly clone the repository:
 git clone git@github.com:POWARSTEAM-PBit/P-Bit-FW.git
 ```
 
+Follow the instructions outlined in the Platform IO Installation
+
 To build the following firmware:
 
 ```
