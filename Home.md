@@ -11,7 +11,7 @@ Firstly clone the repository:
 git clone git@github.com:POWARSTEAM-PBit/P-Bit-FW.git
 ```
 
-Follow the instructions outlined in the Platform IO Installation
+Before compiling and uploading firmware please ensure platformio is installed. To install platformio follow the instructions outlined in the Platform IO Installation document.
 
 To build the following firmware:
 
