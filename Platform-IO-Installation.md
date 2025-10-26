@@ -16,3 +16,15 @@ sudo ln -s ~/.platformio/penv/bin/piodebuggdb ~/.local/bin/piodebuggdb
 ```
 
 ## Windows Installation
+
+Firstly, install Visual Studio Code:
+1. Go to Visual Studio Code: https://code.visualstudio.com/Download
+2. Download the Windows installer and install VS Code.
+3. During installation, check: Add to PATH, Register Code as an editor for supported file types
+
+Secondly, install the Platform IO extension: 
+1. Open VS Code
+2. Press Ctrl+Shift+X (Extensions panel).
+3. Search for PlatformIO IDE.
+4. Click Install.
+5. Wait for installation (it may take a few minutes — PlatformIO downloads its own Python environment and tools).
