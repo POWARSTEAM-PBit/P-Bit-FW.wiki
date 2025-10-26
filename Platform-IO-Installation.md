@@ -15,6 +15,10 @@ sudo ln -s ~/.platformio/penv/bin/pio ~/.local/bin/pio
 sudo ln -s ~/.platformio/penv/bin/piodebuggdb ~/.local/bin/piodebuggdb
 ```
 
+To verify that the program was installed successfully run the following command:
+
+`pio --version` 
+
 ## Windows Installation
 
 Firstly, install Visual Studio Code:
