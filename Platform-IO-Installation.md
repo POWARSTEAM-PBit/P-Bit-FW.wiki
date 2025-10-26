@@ -32,3 +32,7 @@ Secondly, install the Platform IO extension:
 3. Search for PlatformIO IDE.
 4. Click Install.
 5. Wait for installation (it may take a few minutes — PlatformIO downloads its own Python environment and tools).
+
+To verify that the program was installed successfully run the following command in a CMD prompt:
+
+`pio --version` 
